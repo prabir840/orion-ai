@@ -1,0 +1,17 @@
+{
+  "name": "Orion AI",
+  "short_name": "Orion",
+  "description": "AI-powered assistant for Swami Vivekananda University",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#09090F",
+  "theme_color": "#6366F1",
+  "icons": [
+    {
+      "src": "/logo.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
